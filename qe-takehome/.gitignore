@@ -1,0 +1,9 @@
+# Ignore runtime artifacts (do not submit)
+e2e/node_modules/
+e2e/browsers/
+e2e/test-results/
+e2e/playwright-report/
+e2e/blob-report/
+e2e/.auth/
+e2e/explore*.mjs
+e2e/explore*.png

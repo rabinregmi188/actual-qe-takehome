@@ -1,0 +1,19 @@
+{
+  "name": "actual-budget-qe-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QE take-home Playwright E2E tests for Actual Budget",
+  "scripts": {
+    "test": "PLAYWRIGHT_BROWSERS_PATH=./browsers playwright test",
+    "test:headed": "PLAYWRIGHT_BROWSERS_PATH=./browsers playwright test --headed",
+    "test:ui": "PLAYWRIGHT_BROWSERS_PATH=./browsers playwright test --ui",
+    "test:debug": "PLAYWRIGHT_BROWSERS_PATH=./browsers playwright test --debug",
+    "test:clean": "docker compose -f ../docker-compose.yml down -v && docker compose -f ../docker-compose.yml up -d && sleep 45 && PLAYWRIGHT_BROWSERS_PATH=./browsers playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0",
+    "@types/node": "^22.13.0",
+    "typescript": "^5.7.0"
+  }
+}

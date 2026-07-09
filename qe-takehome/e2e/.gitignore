@@ -1,0 +1,8 @@
+node_modules/
+browsers/
+test-results/
+playwright-report/
+blob-report/
+.auth/
+explore*.mjs
+explore*.png
